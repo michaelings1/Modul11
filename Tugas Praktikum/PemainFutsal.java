@@ -8,7 +8,7 @@ class Pemain {
         this.tinggi = tinggi;
         this.berat = berat;
     }
-
+    
     public String toString() {
         return "Tinggi: " + tinggi + " cm, Berat: " + berat + " kg";
     }
