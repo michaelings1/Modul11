@@ -85,7 +85,6 @@ public class PemainFutsal {
         }
 
         ArrayList<Integer> tinggiB = new ArrayList<>();
-
         for (Pemain p : timB) {
             tinggiB.add(p.tinggi);
         }
@@ -93,7 +92,7 @@ public class PemainFutsal {
         Collections.sort(tinggiB);
 
         System.out.println("\nBINARY SEARCH TIM B");
-
+        
         int cari1 = 168;
         int hasil1 = Collections.binarySearch(tinggiB, cari1);
 
@@ -137,7 +136,6 @@ public class PemainFutsal {
             System.out.println("Berat " + beratCari2 + " tidak ditemukan");
 
         System.out.println("\nDATA YANG SAMA ANTAR TIM");
-
         for (Pemain a : timA) {
             for (Pemain b : timB) {
                 if (a.tinggi == b.tinggi) {
